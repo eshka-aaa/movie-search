@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- Page encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Responsive design -->
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <!-- Browser title -->
+  <title>Movie Search App</title>
+
+  <!-- Styles -->
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+<body>
+
+  <!-- Main container -->
+  <div class="container">
+
+    <!-- Application title -->
+    <h1>
+      🎬 Movie Search
+    </h1>
+
+    <!-- Search section -->
+    <div class="search-box">
+
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Enter movie name or genre..."
+      >
+
+      <button id="searchBtn">
+        Search
+      </button>
+
+      <button id="clearSearchBtn">
+        Clear
+      </button>
+
+    </div>
+
+    <!-- Results counter -->
+    <p id="resultCount"></p>
+
+    <!-- Categories -->
+    <div class="categories">
+
+      <button id="favoritesBtn">
+        ❤️ Favorites
+      </button>
+
+      <button id="themeBtn">
+        Theme
+      </button>
+
+      <button id="topRatedBtn">
+        ⭐ Top Rated
+      </button>
+
+      <button onclick="searchCategory('Batman')">
+        Action
+      </button>
+
+      <button onclick="searchCategory('Comedy')">
+        Comedy
+      </button>
+
+      <button onclick="searchCategory('Horror')">
+        Horror
+      </button>
+
+      <button onclick="searchCategory('Anime')">
+        Anime
+      </button>
+
+    </div>
+
+    <!-- Type filters -->
+    <div class="type-filter">
+
+      <button id="allTypeBtn">
+        All
+      </button>
+
+      <button id="movieTypeBtn">
+        Movies
+      </button>
+
+      <button id="seriesTypeBtn">
+        Series
+      </button>
+
+    </div>
+
+    <!-- Movie cards -->
+    <div id="movieContainer">
+
+    </div>
+
+    <!-- Current page -->
+    <div id="pageInfo">
+
+      🎬 Page 1
+
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+
+      <button id="prevBtn">
+        ⬅ Prev
+      </button>
+
+      <button id="nextBtn">
+        Next ➡
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Scroll to top -->
+  <button id="topBtn">
+    ⬆
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
